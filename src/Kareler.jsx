@@ -1,6 +1,5 @@
 import React, { useState } from "react";
 
-// Bu değişkeni YALNIZCA bir state'in ilk değeri olarak kullan.
 const kareIdListesi = ["sqA", "sqB", "sqC", "sqD"];
 
 export default function Kareler() {
