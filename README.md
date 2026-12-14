@@ -1,3 +1,8 @@
+# PROJE HAKKINDA 
+
+React kullanarak etkileşimli karelerden oluşan bir arayüz geliştirdim. useState ile seçili kareyi takip ederek tıklama işlemiyle karelerin aktif ve pasif durumlarını yönettim.
+
+
 # Aktif Kareler
 
 Kreşte çalışan kuzenin minik öğrencileri için basit bir **Aynısını Bul** oyunu yapmak istiyor ve senden yardım istedi. Oyunun `matching_game.webp` görselindeki gibi olmasını istiyor. Kısa bir incelemeden sonra, hemen bir PoC yapmak için kolları sıvadın.
